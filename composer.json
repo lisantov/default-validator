@@ -19,8 +19,7 @@
         "BasicValidators\\Validators\\": "src/validators"
       },
       "files": [
-        "src/helpers.php",
-        "src/validators/EmailValidator.php"
+        "src/helpers.php"
       ]
     }
 }
