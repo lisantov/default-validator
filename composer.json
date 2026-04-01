@@ -1,0 +1,26 @@
+{
+    "name": "lisantov/validators",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "lisantov",
+            "email": "lisantov@yandex.ru"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+      "php": "^8.1 | ^8.2",
+      "illuminate/database": "12.x-dev"
+    },
+    "autoload": {
+      "psr-4": {
+        "BasicValidators\\": "src/",
+        "BasicValidators\\Validators\\": "src/validators"
+      },
+      "files": [
+        "src/helpers.php",
+        "src/validators/EmailValidator.php"
+      ]
+    }
+}
