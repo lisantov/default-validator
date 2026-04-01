@@ -1,9 +1,9 @@
 <?php
 
-namespace DefaultValidator\Validators;
+namespace BasicValidators\Validators;
 
 use Illuminate\Database\Capsule\Manager as Capsule;
-use DefaultValidator\Validator\AbstractValidator;
+use BasicValidators\Validator\AbstractValidator;
 
 class UniqueValidator extends AbstractValidator
 {

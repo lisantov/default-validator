@@ -1,8 +1,8 @@
 <?php
 
-namespace DefaultValidator\Validators;
+namespace BasicValidators\Validators;
 
-use DefaultValidator\Validator\AbstractValidator;
+use BasicValidators\Validator\AbstractValidator;
 
 class RequireValidator extends AbstractValidator
 {

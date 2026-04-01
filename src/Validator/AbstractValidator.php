@@ -1,6 +1,6 @@
 <?php
 
-namespace DefaultValidator\Validator;
+namespace BasicValidators\Validator;
 
 abstract class AbstractValidator
 {
